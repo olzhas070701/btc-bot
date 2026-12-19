@@ -1,0 +1,2 @@
+timestamp,inst,price,status,reason,direction,level,atr_1h,who_punished
+2026-12-19 21:15:00,BTC-USDT-SWAP,47197.4,ЖДЁМ СВИП,НЕТ СНЯТИЯ ЛИКВИДНОСТИ (не вынесли выше уровня),short,47273.2,301.985714285714,"накажут тех, кто входит ДО снятия ликвидности"
